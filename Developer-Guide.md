@@ -4,4 +4,4 @@
 > yarn
 3. Build the application preferably using react-native tool.
 > react-native run-android 
-4. If you encounter any error regarding "react-native-device-info" refer to the issue #4.
+4. If you encounter any error regarding "react-native-device-info" refer to the [issue #4](../../issues/1).
