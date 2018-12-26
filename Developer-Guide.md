@@ -1,1 +1,7 @@
-Welcome to the fyp2_react_native wiki!
+## Build instructions
+1. First clone the project
+2. Use npm or yarn to install the dependencies.
+> yarn
+3. Build the application preferably using react-native tool.
+> react-native run-android 
+4. If you encounter any error regarding "react-native-device-info" refer to the issue #4.
