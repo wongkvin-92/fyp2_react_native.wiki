@@ -1,4 +1,6 @@
-## Build instructions
+We have not yet tried to build this project on a Windows based system yet.
+
+## Building on a UNIX based system (Linux/OSX)
 1. First clone the project
 2. Use npm or yarn to install the dependencies.
 > yarn
