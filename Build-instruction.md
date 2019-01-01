@@ -22,4 +22,5 @@ $ ./gradlew assembleDebug && ./gradlew installDebug
 ```
 or use android studio to install. You can then run `$ npm run start ` from the project directory to start the bundler.  
 
-4. If you encounter any error regarding "react-native-device-info" refer to the [issue #4](../issues/4).
+
+If you encounter any error regarding "react-native-device-info" refer to the [issue #4](../issues/4).
