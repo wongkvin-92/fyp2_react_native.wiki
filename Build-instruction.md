@@ -6,6 +6,10 @@ We have not yet tried to build this project on a Windows based system yet.
 ```
  $ yarn
  ```
+or
+```
+ $ npm i -f
+ ```
 3. Build the application using react-native cli tool. Run react-native eject to generate the android and ios folders.
 ```console
 $ react-native eject
